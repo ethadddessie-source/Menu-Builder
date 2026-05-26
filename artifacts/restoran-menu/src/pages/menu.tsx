@@ -207,10 +207,10 @@ function MenuContent({ tableId }: { tableId: string }) {
         <div className="fixed top-4 right-4 z-50">
           <button
             onClick={() => setLangMenuOpen(o => !o)}
-            className="flex items-center gap-1.5 px-3 py-1.5 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-xs font-bold uppercase text-white transition-colors backdrop-blur-sm"
+            className="flex items-center gap-1.5 px-3 py-1.5 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-xs font-bold text-white transition-colors backdrop-blur-sm"
           >
             <span>{lang === "tr" ? "🇹🇷" : lang === "en" ? "🇬🇧" : "🇪🇹"}</span>
-            <span>{lang.toUpperCase()}</span>
+            <span>{lang === "tr" ? "Türkçe" : lang === "en" ? "English" : lang === "or" ? "Afaan Oromoo" : "አማርኛ"}</span>
             <span className="text-white/60 text-[10px]">▾</span>
           </button>
           {langMenuOpen && (
